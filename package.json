@@ -1,0 +1,10 @@
+{
+  "name": "escape-the-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lernspiel über KI im Arbeitsalltag mit Vorher-Nachher-Wissenstest",
+  "scripts": {
+    "start": "npx serve .",
+    "format": "npx prettier@3.3.3 --write \"js/**/*.js\" \"css/*.css\" index.html config.js"
+  }
+}

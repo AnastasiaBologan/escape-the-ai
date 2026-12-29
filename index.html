@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Escape the AI</title>
+    <meta
+      name="claude:search"
+      content="Ein digitaler Escape Room im Arbeitsalltag mit verständlichem Startbildschirm, Ablaufplan und Abbrechen-Knopf: Als neue Mitarbeiterin oder neuer Mitarbeiter der Firma Nordlicht stoppt man eine KI-Betrugsattacke, mit animiertem Intro, Countdown, drei Schwierigkeitsstufen, Beweiswand und Finale. Menschen ohne KI-Vorwissen lösen sechs interaktive Rätsel zu Chatbots, erfundenen Zahlen, Datenschutz, Betrugsmails, gefälschten Stimmen und guten Anfragen, dazu einen Bonusraum zu Vorurteilen. Mit eingebautem Vorher-Nachher-Wissenstest, Selbsteinschätzung, Vergleichsgruppe mit Infotext und einer Auswertung fürs Projektteam. Dunkles Abendblau mit gezeichnetem Zahlungsterminal."
+    />
+    <meta name="claude:viewport-fit-sides" content="cover" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="band">
+      <span class="logo"><i></i>Escape the AI</span>
+      <div class="steps" id="steps"></div>
+      <button id="abortbtn" class="ghost quit" data-a="abortask" hidden>Abbrechen</button>
+    </header>
+    <div id="modal"></div>
+    <main id="app" class="band">
+      <div class="wrap">
+        <h1>Escape the AI</h1>
+        <p>Wird geladen …</p>
+      </div>
+    </main>
+
+    <script src="config.js"></script>
+    <script src="js/core/helpers.js"></script>
+    <script src="js/core/storage.js"></script>
+    <script src="js/core/media.js"></script>
+    <script src="js/data/questions.js"></script>
+    <script src="js/data/rooms.js"></script>
+    <script src="js/data/infotext.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/ui/components.js"></script>
+    <script src="js/ui/screens.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/admin.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
